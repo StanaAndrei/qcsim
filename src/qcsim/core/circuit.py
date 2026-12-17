@@ -31,6 +31,7 @@ class QuantumCircuit:
         return self
 
     # Convenience wrappers (chainable)
+    def i(self, q: int) -> "QuantumCircuit": return self.apply(gates.I, [q])
     def h(self, q: int) -> "QuantumCircuit": return self.apply(gates.H, [q])
     def x(self, q: int) -> "QuantumCircuit": return self.apply(gates.X, [q])
     def y(self, q: int) -> "QuantumCircuit": return self.apply(gates.Y, [q])
